@@ -1151,7 +1151,48 @@ section.callbar {
 }
 .dark .tiles i, .dark .tiles svg { color: #7ee787; stroke: #7ee787; }
 .strip .tiles > div { text-align: center; }
+/* ===== RICH CREAM THEME ===== */
+:root {
+  --b: #12336f;
+  --g: #1d6b35;
+  --d: #0b1c3f;
+  --s: #f5f0e4;
+  --gold: #b8944f;
+  --sh: 0 8px 24px rgba(70,52,20,.09);
+}
 
+body { background: #fbf8f1; color: #2b3142; }
+.top { background: #fffdf8; border-image: none; border-bottom: 1px solid #e8dfc9; }
+
+/* cards */
+article, .tiles > div, details, form, #menu {
+  background: #fffdf8;
+  border-color: #e8dfc9;
+  border-radius: 14px;
+}
+article { border-bottom: 3px solid var(--gold); }
+h3 { background: transparent; }
+
+/* flat buttons aur icons */
+.btn { background: var(--g); box-shadow: none; }
+.btn::after { display: none; }
+.btn.alt { background: #fffdf8; }
+.tiles i { background: var(--b); border-radius: 12px; }
+
+/* heading ke neeche gold line */
+h2::after, .slider h1::after { background: var(--gold); height: 3px; }
+mark { background: linear-gradient(transparent 62%, #ecdcae 62%); }
+
+/* blur sections par cream parat */
+.blur::after { background: rgba(251,248,241,.9); }
+
+/* footer aur bottom nav */
+footer { background: var(--d); border-top: 3px solid var(--gold); }
+.dock { background: var(--d); }
+.dock .call { background: var(--g); animation: none; }
+
+/* slider ke upar safed Call button */
+.slider .btn.alt { background: transparent; }
 /* bahut chhoti screen par extra points chhupa do */
 @media (max-width: 900px) and (max-height: 600px) {
   .points { display: none; }
