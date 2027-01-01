@@ -1275,3 +1275,39 @@ main section img, footer img {
   .sr.sr { opacity: 1; translate: none; }
   * { transition: none !important; }
 }
+/* ===== HOVER: SAB PAR ===== */
+.logo img, #menu a, h1, h2, h3, p, mark, .btn, summary, details,
+input, select, textarea, iframe, .tiles i, .tiles svg, .tiles .ico,
+.points span, .dots button, .soc a, footer h4, footer a, .dock a i {
+  transition: scale .3s ease, translate .3s ease, rotate .3s ease,
+              color .3s, box-shadow .3s, border-color .3s, filter .3s;
+}
+
+@media (hover: hover) {
+  .logo:hover img { rotate: -6deg; scale: 1.1; }
+  #menu a:hover { translate: 0 -3px; }
+
+  h1:hover, h2:hover, h3:hover { translate: 6px 0; }
+  section p:hover, .points span:hover { translate: 4px 0; }
+  mark:hover { filter: brightness(1.08) saturate(1.4); }
+
+  .btn:hover { scale: 1.05; box-shadow: 0 12px 26px rgba(0,0,0,.25); }
+
+  .tiles > div:hover .ico,
+  .tiles > div:hover svg { rotate: -8deg; scale: 1.15; }
+
+  input:hover, select:hover, textarea:hover {
+    border-color: var(--g);
+    translate: 0 -2px;
+  }
+
+  details:hover { translate: 6px 0; border-color: var(--g); }
+  iframe:hover { box-shadow: 0 20px 45px rgba(0,0,0,.2); }
+
+  footer h4:hover { translate: 4px 0; }
+  footer a:not(.btn):not(.soc a):hover { translate: 8px 0; color: #7ee787; }
+  .soc a:hover { translate: 0 -5px; rotate: 8deg; }
+
+  .dots button:hover { translate: 0 -4px; }
+  .dock a:hover i { translate: 0 -4px; scale: 1.2; }
+}
