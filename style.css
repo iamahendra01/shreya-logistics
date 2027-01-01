@@ -969,3 +969,74 @@ details[open] {
 @media (prefers-reduced-motion: reduce) {
   .dock .call { animation: none; }
 }
+
+/* ===== HOME HERO ===== */
+.slider.hero { overflow: hidden; }
+.slider.big {
+  min-height: calc(100svh - 76px);
+  clip-path: none;
+  padding: 60px 0 100px;
+}
+.slider::before {
+  background: linear-gradient(104deg,
+    #06163f 0 44%, #17901f 44% 44.8%,
+    #06163f55 44.8% 58%, #06163f00 75%);
+}
+
+/* Photo */
+.sl {
+  background-position: 70% center;
+  transform: scale(1);
+  transition: opacity 1.2s, transform 6s;
+}
+.sl.on { transform: scale(1.06); }
+
+/* Heading, text (fixed height, page nahi hilega) */
+.slider h1 {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 3.3em;
+  max-width: 7.5em;
+  font-size: clamp(38px, 5vw, 76px);
+  line-height: 1.1;
+  letter-spacing: -.025em;
+}
+.slider h1::after {
+  content: "";
+  flex-shrink: 0;
+  width: 110px;
+  height: 6px;
+  margin-top: 20px;
+  border-radius: 6px;
+  background: #22b52d;
+}
+.slider p {
+  max-width: 25em;
+  min-height: 4.8em;
+  line-height: 1.6;
+  color: #dbe4ff;
+}
+
+/* Call button aur trust points */
+.slider .alt {
+  background: transparent;
+  border: 2px solid #ffffffaa;
+  color: #fff !important;
+}
+.points { display: grid; gap: 10px; margin-top: 18px; font-weight: 700; }
+.points i { margin-right: 10px; color: #7ee787; }
+
+/* Mobile */
+@media (max-width: 900px) {
+  .slider.big { padding: 240px 0 80px; align-items: flex-end; }
+  .sl {
+    background-position: 65% top;
+    background-size: auto 58%;
+    background-repeat: no-repeat;
+  }
+  .slider::before { background: linear-gradient(#06163f00 20%, #06163f 55%); }
+  .slider h1 { min-height: 4.4em; }
+  .slider p { min-height: 6.4em; }
+  .points { font-size: 14px; }
+}
