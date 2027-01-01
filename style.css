@@ -1197,3 +1197,14 @@ footer { background: var(--d); border-top: 3px solid var(--gold); }
 @media (max-width: 900px) and (max-height: 600px) {
   .points { display: none; }
 }
+/* icon fix: sirf saaf green icon */
+.tiles i {
+  display: inline-block;
+  width: auto;
+  height: auto;
+  background: none;
+  border-radius: 0;
+  color: var(--g);
+  font-size: 34px;
+}
+.dark .tiles i { color: #7ee787; }
