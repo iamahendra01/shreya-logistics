@@ -1083,3 +1083,10 @@ details[open] {
   .slider h1 { min-height: 3.4em; }
   .slider p { min-height: 6.4em; }
 }
+section.callbar {
+  background: linear-gradient(120deg, #06163f, #0a2f86 60%, #17901f);
+  text-align: center;
+}
+.callbar h2 { color: #fff; }
+.callbar h2::after { margin-inline: auto; }
+.callbar .btn { font-size: 22px; }
