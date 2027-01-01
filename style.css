@@ -1040,3 +1040,46 @@ details[open] {
   .slider p { min-height: 6.4em; }
   .points { font-size: 14px; }
 }
+
+/* ===== MOBILE HERO FIX ===== */
+@media (max-width: 900px) {
+  .slider.big {
+    display: block;
+    min-height: 0;
+    padding: 250px 0 70px;
+    background: #06163f;
+  }
+  .slider::before { display: none; }
+
+  .sl {
+    bottom: auto;
+    height: 230px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+  .sl.on { transform: none; }
+
+  .slider h1 {
+    max-width: none;
+    min-height: 2.3em;
+    justify-content: flex-start;
+    font-size: clamp(28px, 8vw, 40px);
+  }
+  .slider h1::after { width: 70px; height: 4px; margin-top: 12px; }
+
+  .slider p {
+    min-height: 4.8em;
+    margin: 12px 0 18px;
+    font-size: 15px;
+  }
+  .slider .btn { padding: 12px 22px; font-size: 14px; }
+  .points { gap: 8px; margin-top: 10px; font-size: 13px; }
+}
+
+@media (max-width: 360px) {
+  .slider.big { padding-top: 205px; }
+  .sl { height: 185px; }
+  .slider h1 { min-height: 3.4em; }
+  .slider p { min-height: 6.4em; }
+}
