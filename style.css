@@ -1090,3 +1090,48 @@ section.callbar {
 .callbar h2 { color: #fff; }
 .callbar h2::after { margin-inline: auto; }
 .callbar .btn { font-size: 22px; }
+
+/* ===== MOBILE HERO: photo background me ===== */
+@media (max-width: 900px) {
+  .slider.big {
+    display: flex;
+    align-items: flex-end;
+    min-height: calc(100svh - 76px);
+    padding: 40px 0 110px;
+    background: #06163f;
+  }
+
+  /* photo poore hero par */
+  .sl {
+    top: 0;
+    bottom: 0;
+    height: auto;
+    background-size: cover;
+    background-position: 65% center;
+  }
+
+  /* upar photo saaf, neeche text ke liye gehra rang */
+  .slider::before {
+    display: block;
+    background: linear-gradient(180deg,
+      rgba(6,22,63,.15) 0%,
+      rgba(6,22,63,.65) 45%,
+      rgba(6,22,63,.96) 100%);
+  }
+
+  .slider h1 {
+    max-width: none;
+    min-height: 2.3em;
+    justify-content: flex-end;
+    font-size: clamp(28px, 8vw, 40px);
+  }
+  .slider h1::after { width: 70px; height: 4px; margin-top: 10px; }
+  .slider p { min-height: 4.8em; margin: 10px 0 16px; font-size: 15px; }
+  .slider .btn { padding: 12px 22px; font-size: 14px; }
+  .points { gap: 8px; margin-top: 8px; font-size: 13px; }
+}
+
+/* bahut chhoti screen par extra points chhupa do */
+@media (max-width: 900px) and (max-height: 600px) {
+  .points { display: none; }
+}
