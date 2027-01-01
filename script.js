@@ -11,3 +11,21 @@ const go=i=>{c=i;sl.forEach((e,n)=>e.classList.toggle('on',n===i));dt2.forEach((
 dt2.forEach((e,n)=>e.onclick=()=>go(n));go(0)}
 const r=document.getElementById('r');
 if(r)r.onsubmit=e=>{e.preventDefault();const m=[...new FormData(r)].map(x=>x.join(': ')).join(String.fromCharCode(10));location.href='https://wa.me/919508862653?text='+encodeURIComponent('Rate enquiry'+String.fromCharCode(10)+m)};
+const items = document.querySelectorAll(
+  'section h2, section .lead, section p, article, .tiles > div, .split img, .g4 img, .full, details, form'
+);
+const watcher = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('show');
+      watcher.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+items.forEach(el => {
+  if (el.closest('article, .tiles > div, form, details') &&
+      !el.matches('article, .tiles > div, form, details')) return;
+  el.classList.add('sr');
+  watcher.observe(el);
+});
