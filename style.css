@@ -1208,3 +1208,45 @@ footer { background: var(--d); border-top: 3px solid var(--gold); }
   font-size: 34px;
 }
 .dark .tiles i { color: #7ee787; }
+/* ===== CLEAN CREAM HERO (desktop) ===== */
+@media (min-width: 901px) {
+  .slider.big {
+    min-height: calc(100svh - 76px);
+    padding: 40px 0 70px;
+    background: #f5f0e4;
+    color: #0b1c3f;
+  }
+  .slider::before { display: none; }
+
+  /* photo sirf right side */
+  .sl { left: 46%; background-position: 45% center; }
+  .sl.on { transform: none; }
+
+  .slider .w > * { max-width: 38%; }
+
+  .slider h1 {
+    min-height: 2.3em;
+    font-size: clamp(40px, 4.2vw, 68px);
+    font-weight: 600;
+    line-height: 1.12;
+    color: #0b1c3f;
+    text-shadow: none;
+  }
+  .slider h1::after { width: 64px; height: 2px; }
+  .slider p { min-height: 3.4em; font-size: 18px; color: #4a5168; }
+
+  .slider .btn {
+    max-width: none;
+    border-radius: 6px;
+    padding: 14px 30px;
+  }
+  .slider.hero .btn.alt {
+    background: transparent;
+    color: #0b1c3f !important;
+    border: 1px solid #0b1c3f;
+  }
+  .points { color: #0b1c3f; font-size: 15px; }
+  .points i { background: none; color: #b8944f; }
+  .dots button { background: #cdbf9c; }
+  .dots button.on { background: #0b1c3f; }
+}
